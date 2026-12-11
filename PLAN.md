@@ -97,6 +97,7 @@ Other ways to measure distance, studied 2026-11-10: more edges from own spells a
 - [x] **CurseForge:** project https://www.curseforge.com/wow/addons/distance-to-target (pending approval on 2026-11-14), set up with the description and icon from `media/`, 1.0.0 for 1.60.1 (Forever) only (maintainer, 2026-11-14)
 - [x] **CurseForge auto-upload:** same setup as YardsToKm. Project ID 1805038; CurseForge Source = GitHub repo, packages new tagged commits only (maintainer); GitHub push webhook to `curseforge.com/api/projects/1805038/package` with the same account API token as YardsToKm, ping 200 OK (2026-11-15). Future releases: bump the TOC version, tag `vX.Y.Z`, push the tag. Don't re-push `v1.0.0` (uploaded by hand)
 
+- [x] **GitHub issue forms:** bug report and feature request, same layout in all four addons (2026-12-11)
 - [ ] **Screenshots for CurseForge:** hero shot, melee, settings page, minimap menu; maintainer takes them, agent crops into `media/`
 
 ## Later ideas

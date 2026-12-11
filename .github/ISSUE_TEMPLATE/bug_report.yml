@@ -1,0 +1,37 @@
+name: Bug report
+description: Report a wrong distance, display problems, or Lua errors.
+labels: []
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the exact text shown, the distance you expected, and how you know (for example, at the edge of a spell's range).
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the kind of target (enemy, friendly NPC, player), where you were, and whether you were in combat.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: WoW client and addon versions
+      placeholder: WoW Forever 1.60.1; Distance to Target 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Settings and other addons
+      description: Include the output of `/dtt` and any addons that change the target frame.
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: Log, Lua errors or screenshots
+      description: Optional. For a wrong distance, the output of `/dtt checks` helps, and a log helps most (see CONTRIBUTING.md). Remove personal details, account information, and private chat first.
